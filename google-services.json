@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "681942444506",
+    "project_id": "mahad-lab5",
+    "storage_bucket": "mahad-lab5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:681942444506:android:de74bc3fbd7215b05638e3",
+        "android_client_info": {
+          "package_name": "com.example.lab5_starter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHjZWY9k45-l4Mt8xOhJ4Aqc_aPHOM_AI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
